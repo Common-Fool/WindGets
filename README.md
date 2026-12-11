@@ -1,10 +1,22 @@
-# Windgets
+# Windgets — free desktop widgets for Windows 11
+
+[![Latest release](https://img.shields.io/github/v/release/Common-Fool/WindGets?label=release)](https://github.com/Common-Fool/WindGets/releases/latest)
+[![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)](#requirements)
+[![License: MIT](https://img.shields.io/github/license/Common-Fool/WindGets)](LICENSE)
+
+**Free, open-source desktop widgets for Windows 11:** a hardware monitor with
+CPU, GPU, RAM and drive load, temperatures, fans and clocks, an in-game FPS
+counter, network speed and ping, weather, mail, Spotify, 2FA codes, notes,
+clipboard history and more. Each widget is its own small frameless window
+that you place anywhere — on a second monitor, for instance — and leave there.
+A ready-made alternative to Rainmeter skins and the Windows 11 Widgets board:
+no skins to write, no ads, no account.
+
+**[⬇ Download the latest version](https://github.com/Common-Fool/WindGets/releases/latest)**
+· Windows 11 · free ·
+[SmartScreen warning?](#windows-protected-your-pc)
 
 📢 Updates and new projects: [Telegram channel](https://t.me/common_fool)
-
-Desktop widgets for Windows 11: hardware telemetry and small everyday tools,
-each in its own frameless window that you can place anywhere — on a second
-monitor, for instance — and leave there.
 
 Every widget is a module. A disabled widget is not loaded at all: no window,
 no background work.
@@ -17,8 +29,8 @@ no background work.
     <th>Classic</th>
   </tr>
   <tr>
-    <td><a href="assets/screenshots/overview-new.webp"><img src="assets/screenshots/overview-new.webp" alt="Every widget in the NEW design"></a></td>
-    <td><a href="assets/screenshots/overview-classic.webp"><img src="assets/screenshots/overview-classic.webp" alt="Every widget in the Classic design"></a></td>
+    <td><a href="assets/screenshots/overview-new.webp"><img src="assets/screenshots/overview-new.webp" alt="Windgets desktop widgets for Windows 11 in the NEW design: CPU, GPU, drives, network, FPS counter, weather, mail and more"></a></td>
+    <td><a href="assets/screenshots/overview-classic.webp"><img src="assets/screenshots/overview-classic.webp" alt="Windgets desktop widgets for Windows 11 in the Classic design"></a></td>
   </tr>
 </table>
 
@@ -90,6 +102,37 @@ The interface is available in English, Russian, Ukrainian, Spanish and Chinese.
 </table>
 
 </details>
+
+## FAQ
+
+**How do I show CPU and GPU temperature on the Windows 11 desktop?**
+Install Windgets and keep the CPU and GPU widgets on. They show load,
+temperatures, fans, clocks and power right on the desktop. Let the app run
+as administrator (it asks on start) and let the CPU card install the PawnIO
+driver: without them Windows does not give out CPU and motherboard sensors.
+
+**Is Windgets a Rainmeter alternative?**
+For hardware monitoring and everyday widgets, yes. The widgets are ready to
+use, with two designs to choose from, and there are no skins or scripts to
+write. Rainmeter is still the tool if you want to build every pixel yourself.
+
+**How do I see FPS in games?**
+Turn on the Frame counter widget. It shows FPS, 1% low and frame time of the
+game in front through Intel PresentMon, which reads Windows events and
+injects nothing into the game.
+
+**Why does it need administrator rights?**
+Most CPU, motherboard and drive sensors can only be read with elevated
+access. See [Requirements](#requirements).
+
+**Why does Windows say "Windows protected your PC"?**
+The installer is not code-signed yet. Click **More info**, then **Run
+anyway**; details are in
+["Windows protected your PC"](#windows-protected-your-pc).
+
+**Is it free? Does it collect any data?**
+It is free and open source under the MIT license, with no analytics, ads or
+accounts. See [Privacy](#privacy).
 
 ## Requirements
 
